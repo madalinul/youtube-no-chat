@@ -1,0 +1,20 @@
+# Node
+node_modules/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Keys and env
+.env
+*.pem
+*.key
+
+# VS Code
+.vscode/
+
+# Build artifacts
+dist/
+build/
